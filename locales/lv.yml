@@ -1,0 +1,4 @@
+lv:
+  hello: Sveika pasaule
+  nested:
+    key: Vērtība 2

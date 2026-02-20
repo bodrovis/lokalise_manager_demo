@@ -1,0 +1,4 @@
+fr:
+  hello: Bonjour le monde!
+  nested:
+    key: Valeur 2

@@ -1,0 +1,4 @@
+en:
+  hello: Hello world
+  nested:
+    key: Value 2
